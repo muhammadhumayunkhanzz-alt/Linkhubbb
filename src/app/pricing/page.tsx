@@ -242,8 +242,9 @@ export default async function PricingPage() {
           <p>
             <strong>How payment works:</strong> Premium is a single once-off payment of {PREMIUM_PRICE_LABEL}. Payfast
             processes payments in South African rand (ZAR); the Payfast checkout shows the exact ZAR amount before
-            you pay. Premium unlocks automatically once Payfast confirms your payment and never renews. Questions?
-            Email <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+            you pay. Premium unlocks automatically once Payfast confirms your payment and never renews. See our{" "}
+            <Link href="/refund-policy">Refund Policy</Link> for how refunds work. Questions? Email{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
           </p>
         </section>
 

@@ -123,6 +123,11 @@ export const FAQS = [
       "Payments are processed securely by Payfast. Linkhub never sees or stores your card details. Payfast settles in South African rand (ZAR) and the checkout shows the exact ZAR amount for the $4.99 price. Premium unlocks as soon as Payfast confirms the payment.",
   },
   {
+    question: "Can I get a refund?",
+    answer:
+      "Yes, in the cases set out in our Refund Policy. If you were charged twice or by mistake, or paid and Premium never unlocked, we will refund you in full. If you changed your mind and have not used any Premium features, ask within 7 days of paying and we will refund you. Approved refunds go back through Payfast to the original payment method. Email us to start a request.",
+  },
+  {
     question: "Will my Linkhub page show up on Google?",
     answer:
       "Yes. Public pages are built to be indexed and include their own title, description, social preview image and structured data. You can switch search indexing off at any time in Settings.",

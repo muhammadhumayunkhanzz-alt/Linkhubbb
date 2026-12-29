@@ -9,6 +9,7 @@ export function LegalShell({
   title,
   intro,
   sections,
+  effectiveDate,
   children,
 }: {
   authed: boolean;
@@ -16,6 +17,7 @@ export function LegalShell({
   title: string;
   intro: string;
   sections: { id: string; title: string }[];
+  effectiveDate?: string;
   children: ReactNode;
 }) {
   return (
@@ -27,7 +29,7 @@ export function LegalShell({
             <p className="eyebrow">{kicker}</p>
             <h1>{title}</h1>
             <p className="legal-intro">{intro}</p>
-            <p className="legal-effective">Effective date: {LEGAL_EFFECTIVE_DATE}</p>
+            <p className="legal-effective">Effective date: {effectiveDate ?? LEGAL_EFFECTIVE_DATE}</p>
           </header>
 
           <div className="legal-layout">

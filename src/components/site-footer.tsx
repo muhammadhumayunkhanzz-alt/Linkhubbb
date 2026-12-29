@@ -11,6 +11,7 @@ const PRODUCT_LINKS = [
 const LEGAL_LINKS = [
   { href: "/privacy", label: "Privacy Policy" },
   { href: "/terms", label: "Terms of Service" },
+  { href: "/refund-policy", label: "Refund Policy" },
   { href: "/privacy#cookies", label: "Cookie notice" },
   { href: "/terms#premium", label: "Premium & payments" },
 ];

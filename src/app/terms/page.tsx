@@ -182,7 +182,9 @@ export default async function TermsPage() {
         <h2>8. Cancellation and refunds</h2>
         <p>
           There is no recurring subscription to cancel. Premium is a single once-off payment that stays unlocked
-          on your account.
+          on your account. Our <Link href="/refund-policy">Refund Policy</Link> explains when a Premium payment can
+          be refunded, how to request a refund and how refunds are paid through Payfast, and it forms part of these
+          Terms.
         </p>
         <p>
           Because Premium is digital content and access is unlocked immediately after Payfast confirms payment, the

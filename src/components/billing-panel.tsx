@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { CheckCircle2, CreditCard, LoaderCircle, ShieldCheck, Sparkles } from "lucide-react";
 import { ApiClientError, apiFetch } from "@/lib/client";
@@ -229,7 +230,9 @@ export function BillingPanel({
             <ShieldCheck size={15} aria-hidden="true" /> Payfast processes the payment and settles in South African rand
             (ZAR). The charge is a single once-off payment of {priceLabel} (currently R{amountZar}). Premium never
             expires and never renews automatically.
-            {sandbox ? " Sandbox mode is on, so no real money moves." : ""}
+            {sandbox ? " Sandbox mode is on, so no real money moves." : ""}{" "}
+            By paying you agree to our <Link href="/terms">Terms</Link> and{" "}
+            <Link href="/refund-policy">Refund Policy</Link>.
           </p>
         </section>
       </div>

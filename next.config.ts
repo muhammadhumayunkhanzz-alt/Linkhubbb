@@ -11,6 +11,9 @@ const nextConfig: NextConfig = {
     ...(process.env.FREECODE_PREVIEW_HOST ? [process.env.FREECODE_PREVIEW_HOST] : []),
     "**.freecode.build",
   ],
+  async redirects() {
+    return [{ source: "/refunds", destination: "/refund-policy", permanent: true }];
+  },
   async headers() {
     const securityHeaders = [
       { key: "X-Content-Type-Options", value: "nosniff" },
